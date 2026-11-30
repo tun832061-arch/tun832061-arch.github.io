@@ -1,72 +1,72 @@
 # Upload calendar (with titles, descriptions and tags)
 
-Every post in order, with everything to paste into YouTube Studio. Upload, choose **Schedule**, and use the date shown. Keep one posting time (4 PM your local time is a reasonable default).
+Every post in order, with everything to paste into YouTube Studio. Upload, choose **Schedule**, and set the date and time shown. Times are for a US audience: weekday episodes 3 PM ET (9 PM Lagos), weekday Shorts 12 PM ET (6 PM Lagos), weekends and Jan 1 at 11 AM ET (5 PM Lagos).
 
 Before posting: replace `[PLANNER LINK]` with your store link (or delete that sentence until the planner is listed), upload the thumbnail and the `.srt` captions file, and for Shorts set **Related video** to the episode named.
 
-| Date | Post | Title |
-|---|---|---|
-| Tue Dec 1 | **Episode 1** | [Why Your Budget Dies in January (The Paycheck Method)](#ep01) |
-| Thu Dec 3 | Short 1 | [Paying the minimum on a $3,200 credit card ðŸ˜¬ #shorts](#short01) |
-| Fri Dec 4 | **Episode 2** | [Debt Snowball vs Avalanche: Which Actually Wins? (Real Numbers)](#ep02) |
-| Sun Dec 6 | Short 2 | [Snowball vs avalanche: the difference was $42 #shorts](#short02) |
-| Tue Dec 8 | **Episode 3** | [Sinking Funds: Never Be "Surprised" by an Expense Again](#ep03) |
-| Thu Dec 10 | Short 3 | [Same $66 a paycheck, opposite results #shorts](#short03) |
-| Fri Dec 11 | **Episode 4** | [The Holiday Budget That Doesn't Follow You Into March](#ep04) |
-| Sun Dec 13 | Short 4 | [$1,040 holiday list, $600 cash. Here's the fix #shorts](#short04) |
-| Tue Dec 15 | **Episode 5** | [What $100 a Month Becomes in 5 Years (Savings vs. Credit Card)](#ep05) |
-| Thu Dec 17 | Short 5 | [$100 a month, 5 years: two very different endings #shorts](#short05) |
-| Fri Dec 18 | **Episode 6** | [The 3-Paycheck Months of 2027 (and What to Do With Them)](#ep06) |
-| Sun Dec 20 | Short 6 | [2027 has 53 Fridays. Check your paychecks #shorts](#short06) |
-| Sat Dec 26 | **Episode 7** | [How to Undo Holiday Debt in 90 Days (Real Numbers)](#ep07) |
-| Mon Dec 28 | Short 7 | [$1,500 holiday debt: 81 months or 90 days? #shorts](#short07) |
-| Tue Dec 29 | **Episode 8** | [Your 2027 Money Reset Checklist (8 Steps That Actually Stick)](#ep08) |
-| Thu Dec 31 | Short 8 | [The 2027 money reset: what's your score out of 8? #shorts](#short08) |
-| Fri Jan 1 | **Episode 9** | [How to Budget on an Irregular Income (Gig, Tips, Commission)](#ep09) |
-| Sun Jan 3 | Short 9 | [Paycheck different every month? Pay yourself a salary #shorts](#short09) |
-| Tue Jan 5 | **Episode 10** | [Emergency Fund: How Much Is Enough, Really? (Find Your Number)](#ep10) |
-| Thu Jan 7 | Short 10 | [How big should your emergency fund be? #shorts](#short10) |
-| Fri Jan 8 | **Episode 11** | [How to Pay Off $10,000 of Debt: 3 Real Scenarios](#ep11) |
-| Sun Jan 10 | Short 11 | [$10,000 of debt: 56 months or 16? #shorts](#short11) |
-| Tue Jan 12 | **Episode 12** | [Credit Card Minimum Payments: The 17-Year Trap (The Math)](#ep12) |
-| Thu Jan 14 | Short 12 | [The minimum payment trap: 201 months #shorts](#short12) |
-| Fri Jan 15 | **Episode 13** | [Where Your Tax Refund Should Go (A Simple Decision Path)](#ep13) |
-| Sun Jan 17 | Short 13 | [Tax refund? Ask these 4 questions first #shorts](#short13) |
-| Tue Jan 19 | **Episode 14** | [How Much Rent Can You Really Afford? (The Real Number)](#ep14) |
-| Thu Jan 21 | Short 14 | [The 30% rent rule is too high. Here's the real number #shorts](#short14) |
-| Fri Jan 22 | **Episode 15** | [Why You're Broke on a Good Salary (Lifestyle Creep Math)](#ep15) |
-| Sun Jan 24 | Short 15 | [Good salary, still broke? Here's where your raises went #shorts](#short15) |
-| Tue Jan 26 | **Episode 16** | [Balance Transfer Cards: When They're Worth It (Real Numbers)](#ep16) |
-| Thu Jan 28 | Short 16 | [0% balance transfer: $1,059 saved, or a trap? #shorts](#short16) |
-| Fri Jan 29 | **Episode 17** | [Budgeting as a Couple: 3 Systems Compared (Real Numbers)](#ep17) |
-| Sun Jan 31 | Short 17 | [Splitting bills 50/50 with your partner: fair? #shorts](#short17) |
-| Tue Feb 2 | **Episode 18** | [One Month In: How to Fix the Budget You Started](#ep18) |
-| Thu Feb 4 | Short 18 | [One month in and your budget broke? Fix it, don't quit #shorts](#short18) |
-| Fri Feb 5 | **Episode 19** | [Valentine's Day on a Budget: The Real Cost of One Nice Dinner](#ep19) |
-| Sun Feb 7 | Short 19 | [Valentine's Day: $367 or $100? #shorts](#short19) |
-| Tue Feb 9 | **Episode 20** | [Tax Refund Advances: What They Really Cost](#ep20) |
-| Thu Feb 11 | Short 20 | [Tax refund advance: the 70% catch #shorts](#short20) |
-| Fri Feb 12 | **Episode 21** | [How to File Your Taxes for Free (and Avoid the Upsells)](#ep21) |
-| Sun Feb 14 | Short 21 | [Stop paying to file your taxes (3 free routes) #shorts](#short21) |
-| Tue Feb 16 | **Episode 22** | [How Much Car Can You Really Afford? (The 20/4/10 Math)](#ep22) |
-| Thu Feb 18 | Short 22 | [How much car can you afford on $60K? #shorts](#short22) |
-| Fri Feb 19 | **Episode 23** | [Buy Now, Pay Later: The Math on 4 Payments](#ep23) |
-| Sun Feb 21 | Short 23 | [Pay in 4 is 0%... until you stack them #shorts](#short23) |
-| Tue Feb 23 | **Episode 24** | [Pay Off Debt or Save First? The Order That Works](#ep24) |
-| Thu Feb 25 | Short 24 | [Pay off debt or save first? Do it in this order #shorts](#short24) |
-| Fri Feb 26 | **Episode 25** | [Your Credit Score, Explained in Numbers](#ep25) |
-| Sun Feb 28 | Short 25 | [The 2 things that move your credit score most #shorts](#short25) |
-| Tue Mar 2 | **Episode 26** | [The 60-Day Money Check-In: Is Your Plan Working?](#ep26) |
-| Thu Mar 4 | Short 26 | [60 days in: is your money plan working? #shorts](#short26) |
-| Fri Mar 5 | **Episode 27** | [Owe Taxes? How to Pay Without a Credit Card](#ep27) |
-| Sun Mar 7 | Short 27 | [Owe taxes? Don't reach for a credit card yet #shorts](#short27) |
-| Tue Mar 9 | **Episode 28** | [The Subscription Audit: Find $50 a Month in 15 Minutes](#ep28) |
-| Thu Mar 11 | Short 28 | [9 subscriptions, $126 a month: the 15-minute audit #shorts](#short28) |
+| Date | Time (Lagos) | Time (US Eastern) | Post | Title |
+|---|---|---|---|---|
+| Tue Dec 1 | 9:00 PM Lagos | 3:00 PM ET | **Episode 1** | [Why Your Budget Dies in January (The Paycheck Method)](#ep01) |
+| Thu Dec 3 | 6:00 PM Lagos | 12:00 PM ET | Short 1 | [Paying the minimum on a $3,200 credit card ðŸ˜¬ #shorts](#short01) |
+| Fri Dec 4 | 9:00 PM Lagos | 3:00 PM ET | **Episode 2** | [Debt Snowball vs Avalanche: Which Actually Wins? (Real Numbers)](#ep02) |
+| Sun Dec 6 | 5:00 PM Lagos | 11:00 AM ET | Short 2 | [Snowball vs avalanche: the difference was $42 #shorts](#short02) |
+| Tue Dec 8 | 9:00 PM Lagos | 3:00 PM ET | **Episode 3** | [Sinking Funds: Never Be "Surprised" by an Expense Again](#ep03) |
+| Thu Dec 10 | 6:00 PM Lagos | 12:00 PM ET | Short 3 | [Same $66 a paycheck, opposite results #shorts](#short03) |
+| Fri Dec 11 | 9:00 PM Lagos | 3:00 PM ET | **Episode 4** | [The Holiday Budget That Doesn't Follow You Into March](#ep04) |
+| Sun Dec 13 | 5:00 PM Lagos | 11:00 AM ET | Short 4 | [$1,040 holiday list, $600 cash. Here's the fix #shorts](#short04) |
+| Tue Dec 15 | 9:00 PM Lagos | 3:00 PM ET | **Episode 5** | [What $100 a Month Becomes in 5 Years (Savings vs. Credit Card)](#ep05) |
+| Thu Dec 17 | 6:00 PM Lagos | 12:00 PM ET | Short 5 | [$100 a month, 5 years: two very different endings #shorts](#short05) |
+| Fri Dec 18 | 9:00 PM Lagos | 3:00 PM ET | **Episode 6** | [The 3-Paycheck Months of 2027 (and What to Do With Them)](#ep06) |
+| Sun Dec 20 | 5:00 PM Lagos | 11:00 AM ET | Short 6 | [2027 has 53 Fridays. Check your paychecks #shorts](#short06) |
+| Sat Dec 26 | 5:00 PM Lagos | 11:00 AM ET | **Episode 7** | [How to Undo Holiday Debt in 90 Days (Real Numbers)](#ep07) |
+| Mon Dec 28 | 6:00 PM Lagos | 12:00 PM ET | Short 7 | [$1,500 holiday debt: 81 months or 90 days? #shorts](#short07) |
+| Tue Dec 29 | 9:00 PM Lagos | 3:00 PM ET | **Episode 8** | [Your 2027 Money Reset Checklist (8 Steps That Actually Stick)](#ep08) |
+| Thu Dec 31 | 6:00 PM Lagos | 12:00 PM ET | Short 8 | [The 2027 money reset: what's your score out of 8? #shorts](#short08) |
+| Fri Jan 1 | 5:00 PM Lagos | 11:00 AM ET | **Episode 9** | [How to Budget on an Irregular Income (Gig, Tips, Commission)](#ep09) |
+| Sun Jan 3 | 5:00 PM Lagos | 11:00 AM ET | Short 9 | [Paycheck different every month? Pay yourself a salary #shorts](#short09) |
+| Tue Jan 5 | 9:00 PM Lagos | 3:00 PM ET | **Episode 10** | [Emergency Fund: How Much Is Enough, Really? (Find Your Number)](#ep10) |
+| Thu Jan 7 | 6:00 PM Lagos | 12:00 PM ET | Short 10 | [How big should your emergency fund be? #shorts](#short10) |
+| Fri Jan 8 | 9:00 PM Lagos | 3:00 PM ET | **Episode 11** | [How to Pay Off $10,000 of Debt: 3 Real Scenarios](#ep11) |
+| Sun Jan 10 | 5:00 PM Lagos | 11:00 AM ET | Short 11 | [$10,000 of debt: 56 months or 16? #shorts](#short11) |
+| Tue Jan 12 | 9:00 PM Lagos | 3:00 PM ET | **Episode 12** | [Credit Card Minimum Payments: The 17-Year Trap (The Math)](#ep12) |
+| Thu Jan 14 | 6:00 PM Lagos | 12:00 PM ET | Short 12 | [The minimum payment trap: 201 months #shorts](#short12) |
+| Fri Jan 15 | 9:00 PM Lagos | 3:00 PM ET | **Episode 13** | [Where Your Tax Refund Should Go (A Simple Decision Path)](#ep13) |
+| Sun Jan 17 | 5:00 PM Lagos | 11:00 AM ET | Short 13 | [Tax refund? Ask these 4 questions first #shorts](#short13) |
+| Tue Jan 19 | 9:00 PM Lagos | 3:00 PM ET | **Episode 14** | [How Much Rent Can You Really Afford? (The Real Number)](#ep14) |
+| Thu Jan 21 | 6:00 PM Lagos | 12:00 PM ET | Short 14 | [The 30% rent rule is too high. Here's the real number #shorts](#short14) |
+| Fri Jan 22 | 9:00 PM Lagos | 3:00 PM ET | **Episode 15** | [Why You're Broke on a Good Salary (Lifestyle Creep Math)](#ep15) |
+| Sun Jan 24 | 5:00 PM Lagos | 11:00 AM ET | Short 15 | [Good salary, still broke? Here's where your raises went #shorts](#short15) |
+| Tue Jan 26 | 9:00 PM Lagos | 3:00 PM ET | **Episode 16** | [Balance Transfer Cards: When They're Worth It (Real Numbers)](#ep16) |
+| Thu Jan 28 | 6:00 PM Lagos | 12:00 PM ET | Short 16 | [0% balance transfer: $1,059 saved, or a trap? #shorts](#short16) |
+| Fri Jan 29 | 9:00 PM Lagos | 3:00 PM ET | **Episode 17** | [Budgeting as a Couple: 3 Systems Compared (Real Numbers)](#ep17) |
+| Sun Jan 31 | 5:00 PM Lagos | 11:00 AM ET | Short 17 | [Splitting bills 50/50 with your partner: fair? #shorts](#short17) |
+| Tue Feb 2 | 9:00 PM Lagos | 3:00 PM ET | **Episode 18** | [One Month In: How to Fix the Budget You Started](#ep18) |
+| Thu Feb 4 | 6:00 PM Lagos | 12:00 PM ET | Short 18 | [One month in and your budget broke? Fix it, don't quit #shorts](#short18) |
+| Fri Feb 5 | 9:00 PM Lagos | 3:00 PM ET | **Episode 19** | [Valentine's Day on a Budget: The Real Cost of One Nice Dinner](#ep19) |
+| Sun Feb 7 | 5:00 PM Lagos | 11:00 AM ET | Short 19 | [Valentine's Day: $367 or $100? #shorts](#short19) |
+| Tue Feb 9 | 9:00 PM Lagos | 3:00 PM ET | **Episode 20** | [Tax Refund Advances: What They Really Cost](#ep20) |
+| Thu Feb 11 | 6:00 PM Lagos | 12:00 PM ET | Short 20 | [Tax refund advance: the 70% catch #shorts](#short20) |
+| Fri Feb 12 | 9:00 PM Lagos | 3:00 PM ET | **Episode 21** | [How to File Your Taxes for Free (and Avoid the Upsells)](#ep21) |
+| Sun Feb 14 | 5:00 PM Lagos | 11:00 AM ET | Short 21 | [Stop paying to file your taxes (3 free routes) #shorts](#short21) |
+| Tue Feb 16 | 9:00 PM Lagos | 3:00 PM ET | **Episode 22** | [How Much Car Can You Really Afford? (The 20/4/10 Math)](#ep22) |
+| Thu Feb 18 | 6:00 PM Lagos | 12:00 PM ET | Short 22 | [How much car can you afford on $60K? #shorts](#short22) |
+| Fri Feb 19 | 9:00 PM Lagos | 3:00 PM ET | **Episode 23** | [Buy Now, Pay Later: The Math on 4 Payments](#ep23) |
+| Sun Feb 21 | 5:00 PM Lagos | 11:00 AM ET | Short 23 | [Pay in 4 is 0%... until you stack them #shorts](#short23) |
+| Tue Feb 23 | 9:00 PM Lagos | 3:00 PM ET | **Episode 24** | [Pay Off Debt or Save First? The Order That Works](#ep24) |
+| Thu Feb 25 | 6:00 PM Lagos | 12:00 PM ET | Short 24 | [Pay off debt or save first? Do it in this order #shorts](#short24) |
+| Fri Feb 26 | 9:00 PM Lagos | 3:00 PM ET | **Episode 25** | [Your Credit Score, Explained in Numbers](#ep25) |
+| Sun Feb 28 | 5:00 PM Lagos | 11:00 AM ET | Short 25 | [The 2 things that move your credit score most #shorts](#short25) |
+| Tue Mar 2 | 9:00 PM Lagos | 3:00 PM ET | **Episode 26** | [The 60-Day Money Check-In: Is Your Plan Working?](#ep26) |
+| Thu Mar 4 | 6:00 PM Lagos | 12:00 PM ET | Short 26 | [60 days in: is your money plan working? #shorts](#short26) |
+| Fri Mar 5 | 9:00 PM Lagos | 3:00 PM ET | **Episode 27** | [Owe Taxes? How to Pay Without a Credit Card](#ep27) |
+| Sun Mar 7 | 5:00 PM Lagos | 11:00 AM ET | Short 27 | [Owe taxes? Don't reach for a credit card yet #shorts](#short27) |
+| Tue Mar 9 | 9:00 PM Lagos | 3:00 PM ET | **Episode 28** | [The Subscription Audit: Find $50 a Month in 15 Minutes](#ep28) |
+| Thu Mar 11 | 6:00 PM Lagos | 12:00 PM ET | Short 28 | [9 subscriptions, $126 a month: the 15-minute audit #shorts](#short28) |
 
 ---
 
 <a id="ep01"></a>
-## Tue Dec 1, 2026 · Episode 1
+## Tue Dec 1, 2026 · 9:00 PM Lagos (3:00 PM ET) · Episode 1
 
 **File:** `channel/ep01/build/video.mp4`
 **Thumbnail:** `channel/ep01/build/thumbnail.png` · **Captions:** `channel/ep01/build/video.srt`
@@ -107,7 +107,7 @@ What's the one bill that always lands at the worst time for you? ðŸ‘‡ (The plann
 ---
 
 <a id="short01"></a>
-## Thu Dec 3, 2026 · Short 1
+## Thu Dec 3, 2026 · 6:00 PM Lagos (12:00 PM ET) · Short 1
 
 **File:** `channel/ep01-short/build/video.mp4`
 **Related video:** Episode 1: Why Your Budget Dies in January (The Paycheck Method)
@@ -128,7 +128,7 @@ paycheck budget, budget by paycheck, biweekly budget, how to budget, shorts
 ---
 
 <a id="ep02"></a>
-## Fri Dec 4, 2026 · Episode 2
+## Fri Dec 4, 2026 · 9:00 PM Lagos (3:00 PM ET) · Episode 2
 
 **File:** `channel/ep02/build/video.mp4`
 **Thumbnail:** `channel/ep02/build/thumbnail.png` · **Captions:** `channel/ep02/build/video.srt`
@@ -163,7 +163,7 @@ Snowball or avalanche, which one are you using? ðŸ‘‡
 ---
 
 <a id="short02"></a>
-## Sun Dec 6, 2026 · Short 2
+## Sun Dec 6, 2026 · 5:00 PM Lagos (11:00 AM ET) · Short 2
 
 **File:** `channel/ep02-short/build/video.mp4`
 **Related video:** Episode 2: Debt Snowball vs Avalanche: Which Actually Wins? (Real Numbers)
@@ -184,7 +184,7 @@ debt snowball vs avalanche, debt snowball, debt avalanche, how to pay off debt, 
 ---
 
 <a id="ep03"></a>
-## Tue Dec 8, 2026 · Episode 3
+## Tue Dec 8, 2026 · 9:00 PM Lagos (3:00 PM ET) · Episode 3
 
 **File:** `channel/ep03/build/video.mp4`
 **Thumbnail:** `channel/ep03/build/thumbnail.png` · **Captions:** `channel/ep03/build/video.srt`
@@ -220,7 +220,7 @@ What's your most "surprising" yearly expense? Car registration, the vet, birthda
 ---
 
 <a id="short03"></a>
-## Thu Dec 10, 2026 · Short 3
+## Thu Dec 10, 2026 · 6:00 PM Lagos (12:00 PM ET) · Short 3
 
 **File:** `channel/ep03-short/build/video.mp4`
 **Related video:** Episode 3: Sinking Funds: Never Be "Surprised" by an Expense Again
@@ -241,7 +241,7 @@ sinking funds, sinking funds for beginners, how to save for christmas, irregular
 ---
 
 <a id="ep04"></a>
-## Fri Dec 11, 2026 · Episode 4
+## Fri Dec 11, 2026 · 9:00 PM Lagos (3:00 PM ET) · Episode 4
 
 **File:** `channel/ep04/build/video.mp4`
 **Thumbnail:** `channel/ep04/build/thumbnail.png` · **Captions:** `channel/ep04/build/video.srt`
@@ -278,7 +278,7 @@ Which cut would you make first: Secret Santa, potluck, or homemade gifts? ðŸ‘‡
 ---
 
 <a id="short04"></a>
-## Sun Dec 13, 2026 · Short 4
+## Sun Dec 13, 2026 · 5:00 PM Lagos (11:00 AM ET) · Short 4
 
 **File:** `channel/ep04-short/build/video.mp4`
 **Related video:** Episode 4: The Holiday Budget That Doesn't Follow You Into March
@@ -299,7 +299,7 @@ holiday budget, christmas budget, how to budget for christmas, avoid holiday deb
 ---
 
 <a id="ep05"></a>
-## Tue Dec 15, 2026 · Episode 5
+## Tue Dec 15, 2026 · 9:00 PM Lagos (3:00 PM ET) · Episode 5
 
 **File:** `channel/ep05/build/video.mp4`
 **Thumbnail:** `channel/ep05/build/thumbnail.png` · **Captions:** `channel/ep05/build/video.srt`
@@ -335,7 +335,7 @@ Which road is your $100 on right now: savings or a card? ðŸ‘‡
 ---
 
 <a id="short05"></a>
-## Thu Dec 17, 2026 · Short 5
+## Thu Dec 17, 2026 · 6:00 PM Lagos (12:00 PM ET) · Short 5
 
 **File:** `channel/ep05-short/build/video.mp4`
 **Related video:** Episode 5: What $100 a Month Becomes in 5 Years (Savings vs. Credit Card)
@@ -356,7 +356,7 @@ save 100 a month, high yield savings account, credit card interest, pay off cred
 ---
 
 <a id="ep06"></a>
-## Fri Dec 18, 2026 · Episode 6
+## Fri Dec 18, 2026 · 9:00 PM Lagos (3:00 PM ET) · Episode 6
 
 **File:** `channel/ep06/build/video.mp4`
 **Thumbnail:** `channel/ep06/build/thumbnail.png` · **Captions:** `channel/ep06/build/video.srt`
@@ -391,7 +391,7 @@ Which schedule are you on, A (Jan, Jul, Dec) or B (Apr, Oct)? ðŸ‘‡
 ---
 
 <a id="short06"></a>
-## Sun Dec 20, 2026 · Short 6
+## Sun Dec 20, 2026 · 5:00 PM Lagos (11:00 AM ET) · Short 6
 
 **File:** `channel/ep06-short/build/video.mp4`
 **Related video:** Episode 6: The 3-Paycheck Months of 2027 (and What to Do With Them)
@@ -412,7 +412,7 @@ Paid every other Friday? Some months bring a third paycheck. Find yours in the f
 ---
 
 <a id="ep07"></a>
-## Sat Dec 26, 2026 · Episode 7
+## Sat Dec 26, 2026 · 5:00 PM Lagos (11:00 AM ET) · Episode 7
 
 **File:** `channel/ep07/build/video.mp4`
 **Thumbnail:** `channel/ep07/build/thumbnail.png` · **Captions:** `channel/ep07/build/video.srt`
@@ -448,7 +448,7 @@ What's your holiday balance this year? No judgment, just the number ðŸ‘‡
 ---
 
 <a id="short07"></a>
-## Mon Dec 28, 2026 · Short 7
+## Mon Dec 28, 2026 · 6:00 PM Lagos (12:00 PM ET) · Short 7
 
 **File:** `channel/ep07-short/build/video.mp4`
 **Related video:** Episode 7: How to Undo Holiday Debt in 90 Days (Real Numbers)
@@ -469,7 +469,7 @@ pay off holiday debt, holiday debt, pay off credit card fast, 90 day debt payoff
 ---
 
 <a id="ep08"></a>
-## Tue Dec 29, 2026 · Episode 8
+## Tue Dec 29, 2026 · 9:00 PM Lagos (3:00 PM ET) · Episode 8
 
 **File:** `channel/ep08/build/video.mp4`
 **Thumbnail:** `channel/ep08/build/thumbnail.png` · **Captions:** `channel/ep08/build/video.srt`
@@ -503,7 +503,7 @@ What's your score out of 8? Drop it below. Zero counts ðŸ‘‡
 ---
 
 <a id="short08"></a>
-## Thu Dec 31, 2026 · Short 8
+## Thu Dec 31, 2026 · 6:00 PM Lagos (12:00 PM ET) · Short 8
 
 **File:** `channel/ep08-short/build/video.mp4`
 **Related video:** Episode 8: Your 2027 Money Reset Checklist (8 Steps That Actually Stick)
@@ -524,7 +524,7 @@ money reset 2027, new year budget, budget checklist, financial checklist, shorts
 ---
 
 <a id="ep09"></a>
-## Fri Jan 1, 2027 · Episode 9
+## Fri Jan 1, 2027 · 5:00 PM Lagos (11:00 AM ET) · Episode 9
 
 **File:** `channel/ep09/build/video.mp4`
 **Thumbnail:** `channel/ep09/build/thumbnail.png` · **Captions:** `channel/ep09/build/video.srt`
@@ -561,7 +561,7 @@ What kind of irregular income do you have: gig, tips, commission or freelance? ð
 ---
 
 <a id="short09"></a>
-## Sun Jan 3, 2027 · Short 9
+## Sun Jan 3, 2027 · 5:00 PM Lagos (11:00 AM ET) · Short 9
 
 **File:** `channel/ep09-short/build/video.mp4`
 **Related video:** Episode 9: How to Budget on an Irregular Income (Gig, Tips, Commission)
@@ -582,7 +582,7 @@ irregular income budget, budget with variable income, gig worker budget, freelan
 ---
 
 <a id="ep10"></a>
-## Tue Jan 5, 2027 · Episode 10
+## Tue Jan 5, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 10
 
 **File:** `channel/ep10/build/video.mp4`
 **Thumbnail:** `channel/ep10/build/thumbnail.png` · **Captions:** `channel/ep10/build/video.srt`
@@ -617,7 +617,7 @@ Where are you right now: zero, starter, or 3+ months? ðŸ‘‡
 ---
 
 <a id="short10"></a>
-## Thu Jan 7, 2027 · Short 10
+## Thu Jan 7, 2027 · 6:00 PM Lagos (12:00 PM ET) · Short 10
 
 **File:** `channel/ep10-short/build/video.mp4`
 **Related video:** Episode 10: Emergency Fund: How Much Is Enough, Really? (Find Your Number)
@@ -638,7 +638,7 @@ emergency fund, how much emergency fund, emergency fund 3 or 6 months, how to bu
 ---
 
 <a id="ep11"></a>
-## Fri Jan 8, 2027 · Episode 11
+## Fri Jan 8, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 11
 
 **File:** `channel/ep11/build/video.mp4`
 **Thumbnail:** `channel/ep11/build/thumbnail.png` · **Captions:** `channel/ep11/build/video.srt`
@@ -673,7 +673,7 @@ Which plan are you on: A, B or C? ðŸ‘‡
 ---
 
 <a id="short11"></a>
-## Sun Jan 10, 2027 · Short 11
+## Sun Jan 10, 2027 · 5:00 PM Lagos (11:00 AM ET) · Short 11
 
 **File:** `channel/ep11-short/build/video.mp4`
 **Related video:** Episode 11: How to Pay Off $10,000 of Debt: 3 Real Scenarios
@@ -694,7 +694,7 @@ pay off 10000 debt, how to pay off credit card debt, debt payoff plan, credit ca
 ---
 
 <a id="ep12"></a>
-## Tue Jan 12, 2027 · Episode 12
+## Tue Jan 12, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 12
 
 **File:** `channel/ep12/build/video.mp4`
 **Thumbnail:** `channel/ep12/build/thumbnail.png` · **Captions:** `channel/ep12/build/video.srt`
@@ -728,7 +728,7 @@ Check your statement: how many years does YOUR minimum-payment box say? ðŸ‘‡
 ---
 
 <a id="short12"></a>
-## Thu Jan 14, 2027 · Short 12
+## Thu Jan 14, 2027 · 6:00 PM Lagos (12:00 PM ET) · Short 12
 
 **File:** `channel/ep12-short/build/video.mp4`
 **Related video:** Episode 12: Credit Card Minimum Payments: The 17-Year Trap (The Math)
@@ -749,7 +749,7 @@ credit card minimum payment, minimum payment trap, how credit card interest work
 ---
 
 <a id="ep13"></a>
-## Fri Jan 15, 2027 · Episode 13
+## Fri Jan 15, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 13
 
 **File:** `channel/ep13/build/video.mp4`
 **Thumbnail:** `channel/ep13/build/thumbnail.png` · **Captions:** `channel/ep13/build/video.srt`
@@ -784,7 +784,7 @@ What's your refund going toward this year? ðŸ‘‡
 ---
 
 <a id="short13"></a>
-## Sun Jan 17, 2027 · Short 13
+## Sun Jan 17, 2027 · 5:00 PM Lagos (11:00 AM ET) · Short 13
 
 **File:** `channel/ep13-short/build/video.mp4`
 **Related video:** Episode 13: Where Your Tax Refund Should Go (A Simple Decision Path)
@@ -805,7 +805,7 @@ tax refund, what to do with tax refund, tax refund 2027, pay off debt with tax r
 ---
 
 <a id="ep14"></a>
-## Tue Jan 19, 2027 · Episode 14
+## Tue Jan 19, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 14
 
 **File:** `channel/ep14/build/video.mp4`
 **Thumbnail:** `channel/ep14/build/thumbnail.png` · **Captions:** `channel/ep14/build/video.srt`
@@ -840,7 +840,7 @@ What percent of your take-home goes to rent? ðŸ‘‡
 ---
 
 <a id="short14"></a>
-## Thu Jan 21, 2027 · Short 14
+## Thu Jan 21, 2027 · 6:00 PM Lagos (12:00 PM ET) · Short 14
 
 **File:** `channel/ep14-short/build/video.mp4`
 **Related video:** Episode 14: How Much Rent Can You Really Afford? (The Real Number)
@@ -861,7 +861,7 @@ how much rent can i afford, rent to income ratio, 30 percent rule rent, rent bud
 ---
 
 <a id="ep15"></a>
-## Fri Jan 22, 2027 · Episode 15
+## Fri Jan 22, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 15
 
 **File:** `channel/ep15/build/video.mp4`
 **Thumbnail:** `channel/ep15/build/thumbnail.png` · **Captions:** `channel/ep15/build/video.srt`
@@ -896,7 +896,7 @@ Be honest: what crept up most for you? Car, rent, or takeout? ðŸ‘‡
 ---
 
 <a id="short15"></a>
-## Sun Jan 24, 2027 · Short 15
+## Sun Jan 24, 2027 · 5:00 PM Lagos (11:00 AM ET) · Short 15
 
 **File:** `channel/ep15-short/build/video.mp4`
 **Related video:** Episode 15: Why You're Broke on a Good Salary (Lifestyle Creep Math)
@@ -917,7 +917,7 @@ lifestyle creep, lifestyle inflation, broke on a good salary, living paycheck to
 ---
 
 <a id="ep16"></a>
-## Tue Jan 26, 2027 · Episode 16
+## Tue Jan 26, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 16
 
 **File:** `channel/ep16/build/video.mp4`
 **Thumbnail:** `channel/ep16/build/thumbnail.png` · **Captions:** `channel/ep16/build/video.srt`
@@ -951,7 +951,7 @@ Have you done a balance transfer? Did you clear it before the promo ended? ðŸ‘‡
 ---
 
 <a id="short16"></a>
-## Thu Jan 28, 2027 · Short 16
+## Thu Jan 28, 2027 · 6:00 PM Lagos (12:00 PM ET) · Short 16
 
 **File:** `channel/ep16-short/build/video.mp4`
 **Related video:** Episode 16: Balance Transfer Cards: When They're Worth It (Real Numbers)
@@ -972,7 +972,7 @@ balance transfer, 0 percent balance transfer, balance transfer credit card, is a
 ---
 
 <a id="ep17"></a>
-## Fri Jan 29, 2027 · Episode 17
+## Fri Jan 29, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 17
 
 **File:** `channel/ep17/build/video.mp4`
 **Thumbnail:** `channel/ep17/build/thumbnail.png` · **Captions:** `channel/ep17/build/video.srt`
@@ -1008,7 +1008,7 @@ Which system do you use: 50/50, by income, or one pot? ðŸ‘‡
 ---
 
 <a id="short17"></a>
-## Sun Jan 31, 2027 · Short 17
+## Sun Jan 31, 2027 · 5:00 PM Lagos (11:00 AM ET) · Short 17
 
 **File:** `channel/ep17-short/build/video.mp4`
 **Related video:** Episode 17: Budgeting as a Couple: 3 Systems Compared (Real Numbers)
@@ -1029,7 +1029,7 @@ budgeting as a couple, couples finances, split bills with partner, 50/50 vs prop
 ---
 
 <a id="ep18"></a>
-## Tue Feb 2, 2027 · Episode 18
+## Tue Feb 2, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 18
 
 **File:** `channel/ep18/build/video.mp4`
 **Thumbnail:** `channel/ep18/build/thumbnail.png` · **Captions:** `channel/ep18/build/video.srt`
@@ -1063,7 +1063,7 @@ What blew up your budget in month one? ðŸ‘‡
 ---
 
 <a id="short18"></a>
-## Thu Feb 4, 2027 · Short 18
+## Thu Feb 4, 2027 · 6:00 PM Lagos (12:00 PM ET) · Short 18
 
 **File:** `channel/ep18-short/build/video.mp4`
 **Related video:** Episode 18: One Month In: How to Fix the Budget You Started
@@ -1084,7 +1084,7 @@ budget not working, fix my budget, budgeting tips, how to stick to a budget, sho
 ---
 
 <a id="ep19"></a>
-## Fri Feb 5, 2027 · Episode 19
+## Fri Feb 5, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 19
 
 **File:** `channel/ep19/build/video.mp4`
 **Thumbnail:** `channel/ep19/build/thumbnail.png` · **Captions:** `channel/ep19/build/video.srt`
@@ -1118,7 +1118,7 @@ Night out or night in this year? ðŸ‘‡
 ---
 
 <a id="short19"></a>
-## Sun Feb 7, 2027 · Short 19
+## Sun Feb 7, 2027 · 5:00 PM Lagos (11:00 AM ET) · Short 19
 
 **File:** `channel/ep19-short/build/video.mp4`
 **Related video:** Episode 19: Valentine's Day on a Budget: The Real Cost of One Nice Dinner
@@ -1139,7 +1139,7 @@ valentines day on a budget, cheap valentines day ideas, valentines day cost, dat
 ---
 
 <a id="ep20"></a>
-## Tue Feb 9, 2027 · Episode 20
+## Tue Feb 9, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 20
 
 **File:** `channel/ep20/build/video.mp4`
 **Thumbnail:** `channel/ep20/build/thumbnail.png` · **Captions:** `channel/ep20/build/video.srt`
@@ -1174,7 +1174,7 @@ Have you ever taken a refund advance? Was it worth it? ðŸ‘‡
 ---
 
 <a id="short20"></a>
-## Thu Feb 11, 2027 · Short 20
+## Thu Feb 11, 2027 · 6:00 PM Lagos (12:00 PM ET) · Short 20
 
 **File:** `channel/ep20-short/build/video.mp4`
 **Related video:** Episode 20: Tax Refund Advances: What They Really Cost
@@ -1195,7 +1195,7 @@ tax refund advance, refund advance loan, tax refund 2027, refund transfer fee, s
 ---
 
 <a id="ep21"></a>
-## Fri Feb 12, 2027 · Episode 21
+## Fri Feb 12, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 21
 
 **File:** `channel/ep21/build/video.mp4`
 **Thumbnail:** `channel/ep21/build/thumbnail.png` · **Captions:** `channel/ep21/build/video.srt`
@@ -1231,7 +1231,7 @@ How did you file last year, and what did it cost? ðŸ‘‡
 ---
 
 <a id="short21"></a>
-## Sun Feb 14, 2027 · Short 21
+## Sun Feb 14, 2027 · 5:00 PM Lagos (11:00 AM ET) · Short 21
 
 **File:** `channel/ep21-short/build/video.mp4`
 **Related video:** Episode 21: How to File Your Taxes for Free (and Avoid the Upsells)
@@ -1252,7 +1252,7 @@ file taxes for free, IRS Free File, free tax filing, VITA tax help, shorts
 ---
 
 <a id="ep22"></a>
-## Tue Feb 16, 2027 · Episode 22
+## Tue Feb 16, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 22
 
 **File:** `channel/ep22/build/video.mp4`
 **Thumbnail:** `channel/ep22/build/thumbnail.png` · **Captions:** `channel/ep22/build/video.srt`
@@ -1287,7 +1287,7 @@ What percent of your income goes to your car, all-in? ðŸ‘‡
 ---
 
 <a id="short22"></a>
-## Thu Feb 18, 2027 · Short 22
+## Thu Feb 18, 2027 · 6:00 PM Lagos (12:00 PM ET) · Short 22
 
 **File:** `channel/ep22-short/build/video.mp4`
 **Related video:** Episode 22: How Much Car Can You Really Afford? (The 20/4/10 Math)
@@ -1308,7 +1308,7 @@ how much car can i afford, 20 4 10 rule, car payment calculator, car loan, short
 ---
 
 <a id="ep23"></a>
-## Fri Feb 19, 2027 · Episode 23
+## Fri Feb 19, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 23
 
 **File:** `channel/ep23/build/video.mp4`
 **Thumbnail:** `channel/ep23/build/thumbnail.png` · **Captions:** `channel/ep23/build/video.srt`
@@ -1343,7 +1343,7 @@ How many pay-in-4 plans do you have open right now? ðŸ‘‡
 ---
 
 <a id="short23"></a>
-## Sun Feb 21, 2027 · Short 23
+## Sun Feb 21, 2027 · 5:00 PM Lagos (11:00 AM ET) · Short 23
 
 **File:** `channel/ep23-short/build/video.mp4`
 **Related video:** Episode 23: Buy Now, Pay Later: The Math on 4 Payments
@@ -1364,7 +1364,7 @@ buy now pay later, pay in 4, BNPL, is buy now pay later bad, shorts
 ---
 
 <a id="ep24"></a>
-## Tue Feb 23, 2027 · Episode 24
+## Tue Feb 23, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 24
 
 **File:** `channel/ep24/build/video.mp4`
 **Thumbnail:** `channel/ep24/build/thumbnail.png` · **Captions:** `channel/ep24/build/video.srt`
@@ -1401,7 +1401,7 @@ Which step are you on right now: 1, 2, 3, 4 or 5? ðŸ‘‡
 ---
 
 <a id="short24"></a>
-## Thu Feb 25, 2027 · Short 24
+## Thu Feb 25, 2027 · 6:00 PM Lagos (12:00 PM ET) · Short 24
 
 **File:** `channel/ep24-short/build/video.mp4`
 **Related video:** Episode 24: Pay Off Debt or Save First? The Order That Works
@@ -1422,7 +1422,7 @@ pay off debt or save, debt vs savings, emergency fund first, employer match, sho
 ---
 
 <a id="ep25"></a>
-## Fri Feb 26, 2027 · Episode 25
+## Fri Feb 26, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 25
 
 **File:** `channel/ep25/build/video.mp4`
 **Thumbnail:** `channel/ep25/build/thumbnail.png` · **Captions:** `channel/ep25/build/video.srt`
@@ -1457,7 +1457,7 @@ What's the one credit habit you're working on this year? ðŸ‘‡
 ---
 
 <a id="short25"></a>
-## Sun Feb 28, 2027 · Short 25
+## Sun Feb 28, 2027 · 5:00 PM Lagos (11:00 AM ET) · Short 25
 
 **File:** `channel/ep25-short/build/video.mp4`
 **Related video:** Episode 25: Your Credit Score, Explained in Numbers
@@ -1478,7 +1478,7 @@ credit score explained, how to improve credit score, credit utilization, FICO sc
 ---
 
 <a id="ep26"></a>
-## Tue Mar 2, 2027 · Episode 26
+## Tue Mar 2, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 26
 
 **File:** `channel/ep26/build/video.mp4`
 **Thumbnail:** `channel/ep26/build/thumbnail.png` · **Captions:** `channel/ep26/build/video.srt`
@@ -1513,7 +1513,7 @@ Your check-in: how many of the 4 questions got a yes? ðŸ‘‡
 ---
 
 <a id="short26"></a>
-## Thu Mar 4, 2027 · Short 26
+## Thu Mar 4, 2027 · 6:00 PM Lagos (12:00 PM ET) · Short 26
 
 **File:** `channel/ep26-short/build/video.mp4`
 **Related video:** Episode 26: The 60-Day Money Check-In: Is Your Plan Working?
@@ -1534,7 +1534,7 @@ budget check in, monthly budget review, is my budget working, debt payoff progre
 ---
 
 <a id="ep27"></a>
-## Fri Mar 5, 2027 · Episode 27
+## Fri Mar 5, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 27
 
 **File:** `channel/ep27/build/video.mp4`
 **Thumbnail:** `channel/ep27/build/thumbnail.png` · **Captions:** `channel/ep27/build/video.srt`
@@ -1570,7 +1570,7 @@ Did you owe or get a refund this year? ðŸ‘‡
 ---
 
 <a id="short27"></a>
-## Sun Mar 7, 2027 · Short 27
+## Sun Mar 7, 2027 · 5:00 PM Lagos (11:00 AM ET) · Short 27
 
 **File:** `channel/ep27-short/build/video.mp4`
 **Related video:** Episode 27: Owe Taxes? How to Pay Without a Credit Card
@@ -1591,7 +1591,7 @@ owe taxes, can't pay taxes, IRS payment plan, pay taxes with credit card, shorts
 ---
 
 <a id="ep28"></a>
-## Tue Mar 9, 2027 · Episode 28
+## Tue Mar 9, 2027 · 9:00 PM Lagos (3:00 PM ET) · Episode 28
 
 **File:** `channel/ep28/build/video.mp4`
 **Thumbnail:** `channel/ep28/build/thumbnail.png` · **Captions:** `channel/ep28/build/video.srt`
@@ -1624,7 +1624,7 @@ How many subscriptions did you find? ðŸ‘‡
 ---
 
 <a id="short28"></a>
-## Thu Mar 11, 2027 · Short 28
+## Thu Mar 11, 2027 · 6:00 PM Lagos (12:00 PM ET) · Short 28
 
 **File:** `channel/ep28-short/build/video.mp4`
 **Related video:** Episode 28: The Subscription Audit: Find $50 a Month in 15 Minutes

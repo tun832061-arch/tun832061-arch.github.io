@@ -30,19 +30,28 @@ for n, d in sched.items():
         posts.append(dict(id=f"short{n:02d}", date=(d + dt.timedelta(2)).isoformat(), kind="Short", n=n, file=f"channel/ep{n:02d}-short/build/video.mp4",
                           title=s['title'], desc=s['desc'], tags=', '.join(tags[:4] + ['shorts']), related=f"Episode {n}: {e['title']}"))
 posts.sort(key=lambda p: (p['date'], p['kind'] != 'Episode'))
+# Posting times (US audience). ET is UTC-5 until DST starts Mar 14 2027; Lagos (WAT) is UTC+1, so Lagos = ET + 6h.
+# Weekday episodes 3 PM ET, weekday Shorts 12 PM ET, weekends and Jan 1 at 11 AM ET.
+HOLIDAYS = {D(2027, 1, 1)}
+for p in posts:
+    d = dt.date.fromisoformat(p['date'])
+    et = 11 if d.weekday() >= 5 or d in HOLIDAYS else (15 if p['kind'] == 'Episode' else 12)
+    h12 = lambda h: f"{(h - 1) % 12 + 1}:00 {'AM' if h < 12 else 'PM'}"
+    p['time_et'] = h12(et) + ' ET'; p['time_local'] = h12(et + 6) + ' Lagos'
+    p['utc'] = f"{d:%Y%m%d}T{et + 5:02d}0000Z"
 for p in posts: assert len(p['title']) <= 100 and len(p['tags']) <= 500, p['id']
 json.dump(posts, open('posts.json', 'w'), indent=1, ensure_ascii=False)
 F = dt.date.fromisoformat
 md = ["# Upload calendar (with titles, descriptions and tags)", "",
-      "Every post in order, with everything to paste into YouTube Studio. Upload, choose **Schedule**, and use the date shown. Keep one posting time (4 PM your local time is a reasonable default).", "",
+      "Every post in order, with everything to paste into YouTube Studio. Upload, choose **Schedule**, and set the date and time shown. Times are for a US audience: weekday episodes 3 PM ET (9 PM Lagos), weekday Shorts 12 PM ET (6 PM Lagos), weekends and Jan 1 at 11 AM ET (5 PM Lagos).", "",
       "Before posting: replace `[PLANNER LINK]` with your store link (or delete that sentence until the planner is listed), upload the thumbnail and the `.srt` captions file, and for Shorts set **Related video** to the episode named.", "",
-      "| Date | Post | Title |", "|---|---|---|"]
+      "| Date | Time (Lagos) | Time (US Eastern) | Post | Title |", "|---|---|---|---|---|"]
 for p in posts:
-    d = F(p['date']); md.append(f"| {d:%a %b} {d.day} | {('**Episode ' + str(p['n']) + '**') if p['kind'] == 'Episode' else 'Short ' + str(p['n'])} | [{p['title']}](#{p['id']}) |")
+    d = F(p['date']); md.append(f"| {d:%a %b} {d.day} | {p['time_local']} | {p['time_et']} | {('**Episode ' + str(p['n']) + '**') if p['kind'] == 'Episode' else 'Short ' + str(p['n'])} | [{p['title']}](#{p['id']}) |")
 md.append("")
 for p in posts:
     d = F(p['date'])
-    md += ["---", "", f'<a id="{p["id"]}"></a>', f"## {d:%a %b} {d.day}, {d.year} · {p['kind']} {p['n']}", "", f"**File:** `{p['file']}`"]
+    md += ["---", "", f'<a id="{p["id"]}"></a>', f"## {d:%a %b} {d.day}, {d.year} · {p['time_local']} ({p['time_et']}) · {p['kind']} {p['n']}", "", f"**File:** `{p['file']}`"]
     md.append(f"**Thumbnail:** `{p['thumb']}` · **Captions:** `{p['captions']}`" if p['kind'] == 'Episode' else f"**Related video:** {p['related']}")
     md += ["", "**Title**", "```", p['title'], "```", "**Description**", "```", p['desc'], "```", "**Tags**", "```", p['tags'], "```"]
     if p['kind'] == 'Episode': md += ["**Pinned comment**", "```", p['pin'], "```"]
@@ -52,7 +61,7 @@ esc = lambda s: s.replace('\\', '\\\\').replace(',', r'\,').replace(';', r'\;')
 ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Paycheck Math//Upload Calendar//EN", "CALSCALE:GREGORIAN"]
 for p in posts:
     d = F(p['date'])
-    ics += ["BEGIN:VEVENT", f"UID:pm-{p['id']}@paycheckmath", "DTSTAMP:20261127T000000Z", f"DTSTART;VALUE=DATE:{d:%Y%m%d}", f"DTEND;VALUE=DATE:{d + dt.timedelta(1):%Y%m%d}",
+    ics += ["BEGIN:VEVENT", f"UID:pm-{p['id']}@paycheckmath", "DTSTAMP:20261127T000000Z", f"DTSTART:{p['utc']}", f"DTEND:{p['utc'][:9]}{int(p['utc'][9:11]) + 1:02d}0000Z",
             "SUMMARY:" + esc(f"Post {p['kind']} {p['n']}: {p['title']}"), "DESCRIPTION:" + esc(f"File: {p['file']}. Full text in UPLOAD_CALENDAR.md."), "END:VEVENT"]
 ics.append("END:VCALENDAR"); open('upload-calendar.ics', 'w').write('\r\n'.join(ics) + '\r\n')
 if len(sys.argv) > 1:
