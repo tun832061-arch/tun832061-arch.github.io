@@ -1,7 +1,7 @@
 [
  {
   "id": "ep01",
-  "date": "2026-11-28",
+  "date": "2026-12-01",
   "kind": "Episode",
   "n": 1,
   "file": "channel/ep01/build/video.mp4",
@@ -14,7 +14,7 @@
  },
  {
   "id": "short01",
-  "date": "2026-11-29",
+  "date": "2026-12-03",
   "kind": "Short",
   "n": 1,
   "file": "channel/ep01-short/build/video.mp4",
@@ -25,7 +25,7 @@
  },
  {
   "id": "ep02",
-  "date": "2026-12-01",
+  "date": "2026-12-04",
   "kind": "Episode",
   "n": 2,
   "file": "channel/ep02/build/video.mp4",
@@ -38,7 +38,7 @@
  },
  {
   "id": "short02",
-  "date": "2026-12-03",
+  "date": "2026-12-06",
   "kind": "Short",
   "n": 2,
   "file": "channel/ep02-short/build/video.mp4",
@@ -49,7 +49,7 @@
  },
  {
   "id": "ep03",
-  "date": "2026-12-04",
+  "date": "2026-12-08",
   "kind": "Episode",
   "n": 3,
   "file": "channel/ep03/build/video.mp4",
@@ -62,7 +62,7 @@
  },
  {
   "id": "short03",
-  "date": "2026-12-06",
+  "date": "2026-12-10",
   "kind": "Short",
   "n": 3,
   "file": "channel/ep03-short/build/video.mp4",
@@ -73,7 +73,7 @@
  },
  {
   "id": "ep04",
-  "date": "2026-12-08",
+  "date": "2026-12-11",
   "kind": "Episode",
   "n": 4,
   "file": "channel/ep04/build/video.mp4",
@@ -86,7 +86,7 @@
  },
  {
   "id": "short04",
-  "date": "2026-12-10",
+  "date": "2026-12-13",
   "kind": "Short",
   "n": 4,
   "file": "channel/ep04-short/build/video.mp4",
@@ -97,7 +97,7 @@
  },
  {
   "id": "ep05",
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "kind": "Episode",
   "n": 5,
   "file": "channel/ep05/build/video.mp4",
@@ -110,7 +110,7 @@
  },
  {
   "id": "short05",
-  "date": "2026-12-13",
+  "date": "2026-12-17",
   "kind": "Short",
   "n": 5,
   "file": "channel/ep05-short/build/video.mp4",
@@ -121,7 +121,7 @@
  },
  {
   "id": "ep06",
-  "date": "2026-12-15",
+  "date": "2026-12-18",
   "kind": "Episode",
   "n": 6,
   "file": "channel/ep06/build/video.mp4",
@@ -134,7 +134,7 @@
  },
  {
   "id": "short06",
-  "date": "2026-12-17",
+  "date": "2026-12-20",
   "kind": "Short",
   "n": 6,
   "file": "channel/ep06-short/build/video.mp4",

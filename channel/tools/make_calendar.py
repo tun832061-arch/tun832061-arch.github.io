@@ -1,7 +1,7 @@
-# make_calendar.py — rebuilds posts.json, UPLOAD_CALENDAR.md and upload-calendar.ics from UPLOAD.md.
+﻿# make_calendar.py — rebuilds posts.json, UPLOAD_CALENDAR.md and upload-calendar.ics from UPLOAD.md.
 #   python3 tools/make_calendar.py [path/to/upload-desk.html]   (run from channel/)
-# Schedule: Ep1 Sat Nov 28 2026, then Tue/Fri in episode order (skipping Dec 18, 22, 25; Ep7 on Sat Dec 26).
-# Each Short goes 2 days after its episode (1 day for Ep1). Shorts' tags = episode's top 4 + "shorts".
+# Schedule: Ep1 Tue Dec 1 2026, then Tue/Fri in episode order (Dec 22 and 25 open; Ep7 on Sat Dec 26).
+# Each Short goes 2 days after its episode. Shorts' tags = episode's top 4 + "shorts".
 import re, json, sys, datetime as dt
 D = dt.date
 up = open('UPLOAD.md').read()
@@ -12,12 +12,14 @@ shorts = {int(m.group(1)): dict(title=m.group(2).strip(), desc=m.group(3).strip(
 m = re.search(r'## Short: `ep01-short.*?\*\*Title:\*\* (.*?)\n\*\*Description:\*\* `(.*?)`', up, re.S)
 shorts[1] = dict(title=m.group(1).strip(), desc=m.group(2).strip())
 N = max(eps); assert sorted(eps) == list(range(1, N + 1)), 'missing episode in UPLOAD.md'
-sched = {1: D(2026, 11, 28)}; d = D(2026, 12, 1); slots = []
+START = D(2026, 12, 1)   # Episode 1 (Tue). Then Tue/Fri in order; Dec 22 and 25 left open; Ep7 on Sat Dec 26.
+slots = []; d = START
 while len(slots) < N + 5:
-    if d.weekday() in (1, 4) and d not in {D(2026, 12, 18), D(2026, 12, 22), D(2026, 12, 25)}: slots.append(d)
+    if d.weekday() in (1, 4) and d not in {D(2026, 12, 22), D(2026, 12, 25)}: slots.append(d)
     d += dt.timedelta(1)
-it = iter(slots)
-for n in range(2, N + 1): sched[n] = D(2026, 12, 26) if n == 7 else next(it)
+it = iter(slots); sched = {}
+for n in range(1, N + 1): sched[n] = D(2026, 12, 26) if n == 7 else next(it)
+assert sched[6] < D(2026, 12, 25) < sched[7] and sched[8] <= D(2026, 12, 31) and sched[19] < D(2027, 2, 14), sched
 posts = []
 for n, d in sched.items():
     e = eps[n]; tags = [t.strip() for t in e['tags'].split(',')]
@@ -25,7 +27,7 @@ for n, d in sched.items():
                       captions=f"channel/ep{n:02d}/build/video.srt", title=e['title'], desc=e['desc'], tags=', '.join(tags), pin=e['pin']))
     if n in shorts:
         s = shorts[n]
-        posts.append(dict(id=f"short{n:02d}", date=(d + dt.timedelta(1 if n == 1 else 2)).isoformat(), kind="Short", n=n, file=f"channel/ep{n:02d}-short/build/video.mp4",
+        posts.append(dict(id=f"short{n:02d}", date=(d + dt.timedelta(2)).isoformat(), kind="Short", n=n, file=f"channel/ep{n:02d}-short/build/video.mp4",
                           title=s['title'], desc=s['desc'], tags=', '.join(tags[:4] + ['shorts']), related=f"Episode {n}: {e['title']}"))
 posts.sort(key=lambda p: (p['date'], p['kind'] != 'Episode'))
 for p in posts: assert len(p['title']) <= 100 and len(p['tags']) <= 500, p['id']
@@ -56,7 +58,7 @@ ics.append("END:VCALENDAR"); open('upload-calendar.ics', 'w').write('\r\n'.join(
 if len(sys.argv) > 1:
     h = open(sys.argv[1]).read()
     h = re.sub(r'const POSTS = .*?;\n', lambda _: 'const POSTS = ' + json.dumps(posts, ensure_ascii=False).replace('</', '<\\/') + ';\n', h, count=1, flags=re.S)
-    h = re.sub(r'All \d+ posts in order, from Nov 28 to [A-Za-z]+ \d+', f"All {len(posts)} posts in order, from Nov 28 to {F(posts[-1]['date']):%b} {F(posts[-1]['date']).day}", h)
+    h = re.sub(r'All \d+ posts in order, from [A-Za-z]+ \d+ to [A-Za-z]+ \d+', f"All {len(posts)} posts in order, from {F(posts[0]['date']):%b} {F(posts[0]['date']).day} to {F(posts[-1]['date']):%b} {F(posts[-1]['date']).day}", h)
     h = re.sub(r'of \d+ posted', f'of {len(posts)} posted', h)
     open(sys.argv[1], 'w').write(h)
 print(len(posts), 'posts,', N, 'episodes, last', posts[-1]['date'])
